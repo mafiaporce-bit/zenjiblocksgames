@@ -1,0 +1,11 @@
+{
+  "name":"zenji-blocks-games","version":"1.0.0","private":true,
+  "description":"An offline counting adventure for Zenji",
+  "scripts":{
+    "standalone":"node scripts/standalone.cjs",
+    "test":"node qa/test.cjs && node qa/test.cjs --games",
+    "test:layouts":"node qa/layouts.cjs",
+    "test:search":"node qa/search.cjs"
+  },
+  "devDependencies":{"playwright":"1.62.1"}
+}

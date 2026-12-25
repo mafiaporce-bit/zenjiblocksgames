@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover,interactive-widget=resizes-visual">
+<title>ZENJI BLOCKS GAMES</title>
+<meta name="theme-color" content="#4dc8fb">
+<meta name="description" content="Play with every number from 1 to 100 in Zenji's world.">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="assets/icon-192.png">
+<link rel="apple-touch-icon" href="assets/icon-192.png">
+<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="activities.css">
+</head>
+<body>
+<div id="game">
+  <div id="land" aria-hidden="true"></div>
+  <header id="bar">
+    <button id="logo" aria-label="Zenji Blocks Games · Explore" data-view="map">
+      <svg viewBox="0 0 222 105" aria-hidden="true">
+        <defs>
+          <path id="lz" d="M18 16H47L16 52H46" transform="rotate(-9 33 38)"/>
+          <path id="le" d="M82 12H61V50H83M62 31H78" transform="rotate(-4 70 30)"/>
+          <path id="ln" d="M100 48V10L128 48V10" transform="rotate(3 112 28)"/>
+          <path id="lj" d="M148 12H177M166 12V39Q166 59 145 44" transform="rotate(4 155 26)"/>
+          <path id="li" d="M196 17V54" transform="rotate(9 196 34)"/>
+          <g id="letters" stroke-linecap="round" stroke-linejoin="round" fill="none"><use href="#lz"/><use href="#le"/><use href="#ln"/><use href="#lj"/><use href="#li"/></g>
+        </defs>
+        <path d="M17 53Q108 36 204 56L195 87Q109 81 26 89Z" stroke="#fff" stroke-width="12" stroke-linejoin="round" fill="#2248ab"/>
+        <path d="M22 58Q108 41 200 59L195 87Q109 81 26 89Z" stroke="#2248ab" stroke-width="5" stroke-linejoin="round" fill="#2248ab"/>
+        <use href="#letters" stroke-width="23" stroke="white" y="2"/>
+        <use href="#letters" stroke-width="17" stroke="#244292" y="3.8"/>
+        <g stroke-linecap="round" stroke-linejoin="round" stroke-width="14.4" fill="none" transform="translate(0 2)">
+          <use href="#lz" stroke="#ff5067"/><use href="#le" stroke="#ffbe10"/><use href="#ln" stroke="#53d540"/><use href="#lj" stroke="#19b9ff"/><use href="#li" stroke="#ae65ff"/>
+        </g>
+        <path d="M13 19L25 17M59 12H70M98 20V12M149 10L157 11M197 16L195 25" stroke="#fff" stroke-width="3.2" stroke-linecap="round" opacity=".6"/>
+        <text x="111" y="81" text-anchor="middle" font-size="18.7" letter-spacing=".6" fill="white" stroke="white" stroke-width="1.2">BLOCKS GAMES</text>
+      </svg>
+    </button>
+    <div id="worlds" aria-label="Choose scenery"></div>
+    <div id="tools">
+      <form id="lookup" role="search" autocomplete="off">
+        <svg viewBox="0 0 28 28" aria-hidden="true"><circle cx="11" cy="11" r="8" fill="#d8f7ff"/><path d="M17 17L25 25"/></svg>
+        <input id="search" aria-label="Enter a number from 1 to 100" placeholder="1 – 100" enterkeyhint="go" inputmode="numeric" maxlength="3" autocomplete="off" type="text">
+        <button type="submit" id="go" aria-label="Go to number"></button>
+      </form>
+      <button class="round" id="sound" aria-label="Mute"></button>
+      <button class="round" id="settings" data-view="settings" aria-label="Parent settings"></button>
+    </div>
+  </header>
+  <main id="stage"></main>
+  <nav id="dock" aria-label="Main"></nav>
+  <div id="announce" role="status" aria-live="polite" class="sr"></div>
+</div>
+<script src="blocks.js"></script>
+<script src="icons.js"></script>
+<script src="voice.js"></script>
+<script src="audio.js"></script>
+<script src="activities.js"></script>
+<script src="game.js"></script>
+</body>
+</html>
